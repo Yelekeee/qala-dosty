@@ -1,0 +1,41 @@
+{
+  "description": "Ground-truth labels for AI scanner accuracy evaluation",
+  "version": "1.0",
+  "labels": [
+    {
+      "image": "ramp_good.jpg",
+      "expected_status": "accessible",
+      "expected_score_min": 65,
+      "expected_score_max": 100,
+      "expected_objects": ["ramp", "entrance"]
+    },
+    {
+      "image": "ramp_damaged.jpg",
+      "expected_status": "partial",
+      "expected_score_min": 35,
+      "expected_score_max": 69,
+      "expected_objects": ["ramp"]
+    },
+    {
+      "image": "stairs_only.jpg",
+      "expected_status": "inaccessible",
+      "expected_score_min": 0,
+      "expected_score_max": 39,
+      "expected_objects": ["stairs"]
+    },
+    {
+      "image": "tactile_good.jpg",
+      "expected_status": "accessible",
+      "expected_score_min": 65,
+      "expected_score_max": 100,
+      "expected_objects": ["tactile_paving", "pedestrian_crossing"]
+    },
+    {
+      "image": "entrance_accessible.jpg",
+      "expected_status": "accessible",
+      "expected_score_min": 65,
+      "expected_score_max": 100,
+      "expected_objects": ["entrance", "ramp"]
+    }
+  ]
+}
